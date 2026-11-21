@@ -49,7 +49,7 @@ echo -e " Repository : zaker240091-bit/autoscript-vip (Fixed WS)"
 echo -e "${Y}----------------------------------------------------------${NC}"
 
 if [ "${EUID}" -ne 0 ]; then
-    echo -e "${ERROR} Jalankan sebagai root: sudo -i lalu ulangi instalasi."
+    echo -e "${ERROR} Jalankan sebagai root: sudo su lalu ulangi instalasi."
     exit 1
 fi
 
